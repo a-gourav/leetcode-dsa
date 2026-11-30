@@ -9,4 +9,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/a-gourav/leetcode-dsa/tree/master/2076-process-restricted-friend-requests) |
+## Array
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/a-gourav/leetcode-dsa/tree/master/1357-apply-discount-every-n-orders) |
+## Hash Table
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/a-gourav/leetcode-dsa/tree/master/1357-apply-discount-every-n-orders) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/a-gourav/leetcode-dsa/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
