@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/a-gourav/leetcode-dsa/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/a-gourav/leetcode-dsa/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/a-gourav/leetcode-dsa/tree/master/1201-ugly-number-iii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/a-gourav/leetcode-dsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/a-gourav/leetcode-dsa/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/a-gourav/leetcode-dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/a-gourav/leetcode-dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/a-gourav/leetcode-dsa/tree/master/1992-find-all-groups-of-farmland) |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/a-gourav/leetcode-dsa/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/a-gourav/leetcode-dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/a-gourav/leetcode-dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/a-gourav/leetcode-dsa/tree/master/1992-find-all-groups-of-farmland) |
@@ -194,4 +197,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/a-gourav/leetcode-dsa/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/a-gourav/leetcode-dsa/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
