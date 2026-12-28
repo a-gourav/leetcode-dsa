@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/a-gourav/leetcode-dsa/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/a-gourav/leetcode-dsa/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/a-gourav/leetcode-dsa/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/a-gourav/leetcode-dsa/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2256-minimum-average-difference](https://github.com/a-gourav/leetcode-dsa/tree/master/2256-minimum-average-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/a-gourav/leetcode-dsa/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/a-gourav/leetcode-dsa/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String Matching
 |  |
 | ------- |
